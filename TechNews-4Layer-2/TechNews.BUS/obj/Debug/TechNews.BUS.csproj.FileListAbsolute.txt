@@ -1,0 +1,11 @@
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.BUS.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.BUS.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.DAL.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.DTO.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.DTO.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\bin\Debug\TechNews.DAL.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\obj\Debug\TechNews.BUS.csproj.AssemblyReference.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\obj\Debug\TechNews.BUS.csproj.CoreCompileInputs.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\obj\Debug\TechNews.6F7165E0.Up2Date
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\obj\Debug\TechNews.BUS.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.BUS\obj\Debug\TechNews.BUS.pdb

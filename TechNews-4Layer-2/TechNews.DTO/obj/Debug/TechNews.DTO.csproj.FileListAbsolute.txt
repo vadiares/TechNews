@@ -1,0 +1,6 @@
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\bin\Debug\TechNews.DTO.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\bin\Debug\TechNews.DTO.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\obj\Debug\TechNews.DTO.csproj.AssemblyReference.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\obj\Debug\TechNews.DTO.csproj.CoreCompileInputs.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\obj\Debug\TechNews.DTO.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DTO\obj\Debug\TechNews.DTO.pdb

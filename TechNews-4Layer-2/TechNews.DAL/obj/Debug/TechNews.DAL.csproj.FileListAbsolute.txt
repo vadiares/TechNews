@@ -1,0 +1,9 @@
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\bin\Debug\TechNews.DAL.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\bin\Debug\TechNews.DAL.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\bin\Debug\TechNews.DTO.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\bin\Debug\TechNews.DTO.pdb
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\obj\Debug\TechNews.DAL.csproj.AssemblyReference.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\obj\Debug\TechNews.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\obj\Debug\TechNews.EF31E621.Up2Date
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\obj\Debug\TechNews.DAL.dll
+C:\Users\Banan\Desktop\TechNews-AI\TechNews-4Layer-2\TechNews.DAL\obj\Debug\TechNews.DAL.pdb
